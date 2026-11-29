@@ -55,8 +55,9 @@ the plethystic logarithm. The cyclic formula then determines the
 contribution along each of the three Klein-four branches. On the
 resolution, two framings give a recurrence in the Euler characteristic
 of a stable pair. Its boundary values follow from the derived McKay
-correspondence. We specify the global orientations and give the
-cohomological products for both actions.
+correspondence. With these global orientations we obtain the
+abelian stable-pair formula of CKM, both of their orbifold point
+formulas and the cohomological products.
 This is an AI-generated preprint. OpenAI's ChatGPT and Codex developed
 the proposed arguments, drafted the manuscript and helped check the calculations.
 \end{abstract}
@@ -130,7 +131,8 @@ curve classes, indexed by the nontrivial characters of $G$, with
 $h=|G|-1$ \cite[(2.1), \S4.2]{CKM}.
 
 \subsection*{Three equivariant indices}
-Let $T$ be the diagonal torus preserving the volume form. Its coordinate
+Let $T$ be the diagonal torus preserving the volume form, denoted
+$T_2$ for the abelian actions in \cite[\S4.1]{CKM}. Its coordinate
 function characters $t_1,t_2,t_3,t_4$ satisfy $\prod_jt_j=1$.
 Write $w=t_4$. The mass $y$ is the character of a further torus
 $\C_y^*$ acting trivially on the spaces. We take the cover $\mathbb T$
@@ -232,9 +234,16 @@ coefficient of $q^n$ is a finite Laurent polynomial in the curve
 variables, so inversion and multiplication are defined coefficientwise.
 
 Theorems~\ref{cyclic} and~\ref{klein} establish \eqref{crc} at generic
-weights and mass. CKM proved that their proposed closed forms imply
-\eqref{crc} \cite[Thm.~5.17]{CKM}. Our task is to identify the series
-of geometric indices. We use the fourth coordinate to fix orientations
+weights and mass. For each group, CKM proved that their stable-pair
+Conjecture~4.3 together with their orbifold Conjecture~5.13 (cyclic)
+or~5.14 (Klein four) implies \eqref{crc} \cite[Thm.~5.17]{CKM}.
+Here we first compute the normalized orbifold index, then determine
+the pair index from its geometric boundary values and a recurrence.
+Comparing these two series proves \eqref{crc}. Corollaries
+\ref{cor:ckm-pt} and~\ref{cor:ckm-orb} express the results in CKM's
+original variables.
+
+We use the fourth coordinate to fix orientations
 on whole moduli spaces. Projection from $Y\times\A^1$ presents a
 compactly supported sheaf by a sheaf on $Y$ and an endomorphism. The
 same description holds equivariantly on the affine cover of $\oc$.
@@ -428,9 +437,15 @@ degree-one terms with their trace duals. Their ranks give the sign
 $(-1)^{d_0+p+d_4}$. Passing to the three-coordinate quotient for the
 spectral orientation exchanges $D_4\otimes\End V$ with its third
 exterior dual, of invariant rank $d_4$. The two determinant
-comparisons of \cite[Lemmas~4.14--4.15]{Liu} apply here because
-the invariant projection commutes with the wedge-trace dualities and
-with the ideal triangles. Each exchange of a rank-$e$ summand gives
+comparisons in \cite[Lemmas~4.14--4.15]{Liu} are stated for the
+cyclic action. For Klein four, apply the invariant projection to the
+same two Koszul diagrams. Over $\C$ the projection is exact, so
+preserves the ideal triangles. The wedge-trace pairing identifies
+each character summand with the dual of the inverse-character
+summand. Its invariant restriction is therefore still perfect.
+The fixed cokernel above is unchanged by the projection. Thus the
+following rank calculation also compares the two global
+orientations for Klein four. Each exchange of a rank-$e$ summand gives
 $(-1)^e$ by \cite[Prop.~B.2]{CZZ}. Including exterior duality, the
 parity on $\wedge^\bullet P_V$ is
 \[
@@ -502,7 +517,10 @@ which commutes with these monomial rescalings, gives
 
 For ordinary points, distinct toric vertices of $X$ have disjoint
 support. The intrinsic orientations multiply on these vertices
-\cite[Prop.~3.6]{Liu}. Applying the rank-one case of
+\cite[Prop.~3.6]{Liu}. The component sign $(-1)^n$ also multiplies,
+since $n$ is the sum of the chart lengths. It supplies the
+$(-1)^n$ in the rank-one counting convention of \cite[(1)]{KR}.
+Applying the rank-one case of
 \cite[Thm.~1.1]{KR} on each smooth affine fourfold chart therefore gives
 \begin{equation}\label{points}
  \PL Z_0=H(q,y)\sum_{p\in Y^T}
@@ -797,16 +815,35 @@ normalized super-sheaves.
 
 \smallskip\noindent
 \emph{Compatibility on disjoint supports.}
-Consider the two maps obtained by splitting a disjoint pair of
-modules before or after eliminating the redundant arrows. The
-two comparisons compose by the
-Clifford composition rule. In the relative off-diagonal variables
+There are two maps on the spinor lines of ordered disjoint blocks
+$V,W$, obtained by splitting the blocks before or after eliminating
+the redundant arrows. Write $N^{\rm ch}_{VW},N^{\rm col}_{VW}$
+for the off-diagonal normal bundles of block sum in the ordinary
+chart and the coloured model. The transverse coordinates give
+\[
+ 0\longrightarrow N^{\rm ch}_{VW}\longrightarrow N^{\rm col}_{VW}
+  \longrightarrow D_{VW}=F_{VW}\oplus G_{VW}\oplus J_{VW}
+  \longrightarrow0.
+\]
+Here each subscript specifies the ordered Hom space. Let $P'_{WV}$
+be the corresponding quotient of fourth polarizations in the
+opposite order. The normal derivative embeds $J_{WV}$ in $P'_{WV}$.
+By the Clifford composition rule \cite[Lem.~2.26]{KR} and the
+determinant sequence, the transition compares
+$\det D_{VW}\otimes\det P'_{WV}$ with
+$\det(J_{VW}\oplus J_{WV})$. In bases adapted to the two $J$'s,
+cancel their top wedges. The exterior-duality contraction on the
+remaining wedges is the determinant of the map
+\[
+ D_{VW}/J_{VW}\longrightarrow (P'_{WV}/J_{WV})^\vee
+\]
+given by the wedge-trace pairing with the normal derivative.
+In the relative off-diagonal variables
 the nonclosing gauge eliminations are successive differences,
 the reverse-arrow substitutions are triangular with unit diagonal,
 and loop averaging has constant determinant. After cancelling the
-$J$ determinants one pairs $(F,G)$ in one ordered Hom space with
-the remaining fourth polarization in the opposite one. Representatives
-there are the sum-zero $34$ entries and the internal reverse $24$
+$J$ determinants the opposite polarization has representatives
+given by the sum-zero $34$ entries and the internal reverse $24$
 entries with closing entry zero. In the first pairing the matrix is
 $F\mapsto(F_{s-1}-F_s)_{s=0}^{r-1}$ with both end values zero.
 Dropping the last output coordinate gives a triangular matrix of
@@ -850,10 +887,15 @@ characters, substitution into \eqref{spin} gives
  \det J=w^{-d}.
 \]
 The characters cancel. The normal parity is $d$, which equals
-$u_0+u_1$, the difference of grading shifts, modulo two. The scalar
-argument for disjoint supports applies to the residual rank monoid
-in $\Z^2$. Thus the branch comparison also preserves the factorization
-maps, as required to use it in Part~\ref{kle}.
+$u_0+u_1$, the difference of grading shifts, modulo two. In the
+determinant map above the odd $F,G$ spaces pair with their opposite
+odd Hom spaces, and the even $J$ factors cancel. The difference
+matrices have the same nonzero pivots on each homogeneous Hom
+space. Their determinant depends only on the residual ranks of
+the two blocks. The same cocycle rescaling works in the lattice
+generated by the residual rank monoid in $\Z^2$. This verifies the
+compatibility of the disjoint-support maps on each branch required
+by \cite[Def.~3.56, Thm.~3.57]{Thimm}.
 \end{proof}
 
 \subsection{Determination of the cyclic orbifold series}\label{orb:cyclic}
@@ -1083,14 +1125,18 @@ sections. The image is the unique pointed quotient of the prescribed
 deviation. The assertion for arbitrary objects follows by induction
 on the filtrations. Extensions of sheaves in degree zero remain in
 degree zero, and the generators of the graded pieces are coarse
-functions times the original section. The transform commutes with
-these functions. The inverse transform gives extensions of pure
-curve sheaves, which are again pure. The transform and its inverse
-commute with change of the parameter scheme, by base change for the
-two kernels. Fibrewise concentration in degree zero gives flat
-families of sheaves, and Nakayama's lemma gives surjectivity of the
-frame in families. This proves the isomorphism of the two moduli
-functors.
+functions times the original section. Both transforms are linear
+over the coarse ring, so those same functions of the original frame
+lift the generators through each extension. The inverse transform
+gives extensions of pure curve sheaves, which are again pure.
+For a parameter scheme $B$, take the two kernels relative to $B$
+and apply derived base change. The filtrations are needed only on
+geometric fibres. On each fibre the transformed target is a sheaf
+in degree zero. For the relatively perfect transformed complex this
+is the fibre criterion for a $B$-flat sheaf. Nakayama's lemma on the
+cokernel then gives surjectivity of the transformed frame. The two
+inverse constructions therefore identify the moduli functors also
+over nonreduced bases.
 
 For equality of the virtual indices we also need the obstruction
 maps, the Serre form and the orientation. The kernel commutes with
@@ -1103,9 +1149,29 @@ the skew group algebra $R\rtimes G$ with its relative bimodule
 dual. The transform gives the same bimodule on the quotient stack.
 The ratio of the two trace identifications is a unit of the centre
 $R^G$. On the free locus the transform is descent and the two
-volumes agree, so the unit is one. The unit splits off the scalar
-endomorphisms $R^G$ in degree zero on both sides. Their cofibres
-are the trace-free quadratic theories. The trivial colour of
+volumes agree, so the unit is one. Scalar multiplication is the same
+central action of $R^G$ on both sides. For the two rank-one complexes
+the trace composed with scalar multiplication is the identity.
+Removing this common scalar summand identifies their trace-free
+endomorphism theories with their Serre pairings.
+
+One can also check that this identification respects the closed
+Calabi--Yau class. Write $A=R\rtimes G$. Its diagonal Koszul
+resolution over the separable algebra $\C G$ has length four,
+so its Hochschild homology $HH_i(A)$ vanishes for $i>4$. In
+degree four the filtration by powers of the negative cyclic
+variable gives $HC^-_4(A)\cong HH_4(A)$: lifting a top cycle
+successively encounters obstruction and ambiguity groups only
+in degrees above four. In the sector of $g\in G$ the Koszul
+differential contracts with $(x_j-gx_j)_{j=1}^4$. For $g\ne1$
+one of these entries is a nonzero element of the domain $R$, so
+there is no top cycle. The identity sector gives precisely the
+invariant top forms, determined by restriction to the free locus.
+The kernel induces a dg Morita equivalence, which preserves the
+mixed complex \cite[Thm.~5.2(a)]{Keller}; consequently it carries
+the unique closed lift of the volume to the corresponding lift.
+
+The trivial colour of
 $\Phi(F)$ is $\RG(F)$, so the tautological insertions also agree.
 Finally, the product form of the kernel implies that $\Phi$ commutes
 with scaling the fourth operator and the framing map to zero.
@@ -1145,7 +1211,7 @@ for a $U$-linearized line $N$.
 Then $\sqrt N\star\widehat{\mathcal O}^{\mathrm{vir}}_M$ is the
 localization of a class in the ordinary equivariant coherent group
 $G_0^U(M)$. On a torus-fixed component the operator $\sqrt N\star$ multiplies
-by the ordinary rank-one square root of the underlying line and
+by the rank-one square root of its class in ordinary $K^0[1/2]$ and
 the half-power of its character \cite[eq.~(128)]{OT}. Tensoring by $\lam(B)$ for an equivariant
 bundle $B$ preserves this conclusion.
 \end{lemma}
@@ -1179,7 +1245,10 @@ for $\rho^*W$ with prescribed norm line $\rho^*\det P$. This is the
 $\mathrm{Spin}^{\mathrm c}$ description. The exterior module from
 the isotropic bundle has norm $\det\Lambda$, and tensoring the
 module by a line multiplies its norm by the square of that line
-\cite[Prop.~5.9 and proof of Thm.~5.22]{KuhnSpin}.
+\cite[Prop.~5.9 and proof of Thm.~5.22]{KuhnSpin}. This is a
+Clifford-module identity on the quotient stack. Kuhn's comparison
+with the Oh--Thomas class in Theorem~5.22 is nonequivariant;
+the equivariant lift here will come from an actual line on the flag.
 By the hypothesis and the Kummer exact sequence there is consequently
 a $U$-linearized line $D$ on $\mathcal F$ with
 \[
@@ -1421,37 +1490,64 @@ spatial and mass characters. This regularity is the reason for
 constructing the lift before taking the framing limits.
 
 \emph{Localization in the framing torus.}
-Since $T_f$ acts trivially on $W$, on its fixed locus we have
-$F=\xi_1 F_1\oplus\xi_2 F_2$. Generic generation by $E$ and
-purity exclude any other weight. Writing $F_2=L\otimes G_2$, the
-fixed sections are ordinary rank-one pairs with targets $F_1$ and
-$G_2$, either possibly empty. The same decomposition holds in
-derived deformations. Weight complexes split and any further weight
-with zero classical fibre vanishes by derived Nakayama.
+Since $T_f$ acts trivially on $W$, a framing-fixed target splits into
+weight sheaves. Generic generation and purity allow only the two
+framing weights. Thus $F=\xi_1 F_1\oplus \xi_2 F_2$, where
+$F_2=L\otimes G_2$, and the sections are ordinary pairs with targets
+$F_1,G_2$, either possibly empty. This also identifies the fixed
+obstruction maps. Over a derived parameter scheme with trivial
+framing-torus action, an equivariant perfect complex on $W$ is a
+graded perfect complex. Taking the fibre of its restriction to $D$
+at the specified graded frame is done weight by weight. Locally at
+the given point every further weight vanishes by derived Nakayama.
+The derived fixed fibre is therefore the product of the two
+rank-one framed fibres.
 
-On $D$ a deformation of a line is a deformation of its determinant.
-Moreover $\RG_W\OO(-D)[1]=0$ is the relative tangent complex of
-$\operatorname{Pic}(W)\to\operatorname{Pic}(D)$ at the chosen line.
-Thus framing a rank-one complex at infinity formally fixes its
-determinant. Its trace-free complex is supported on the compact
-support of the target. Restriction to $X$ identifies this complex
-and its Serre pairing with the ordinary pair theory. Tensoring the
-second block by $L^{-1}$ gives the theory of $G_2$. At $t=0$ the
-evaluation of $J$ is the product of the diagonal evaluations and
-the evaluation on the off-diagonal summands. Placing each exterior
-basis element beside its trace dual groups the factors in even
-pairs. This fixes the relative sign on the entire fixed locus. The
-weight-zero cone is the product of the two diagonal cones. On fully
-spatially fixed components the oriented square-root Gysin map takes
-the exterior product as well. Indeed the two tautological isotropic
-sections lie in separate orthogonal summands. Apply the localized
-Whitney sum argument of \cite[Lem.~4.8]{KiemPark}, using its
-$K$-theoretic isotropic reduction (10.8) in \cite[\S10.2]{KiemPark}.
-On the successive blowups used in that argument the two section
-lines split off, and their determinant square roots multiply. The remaining ordinary
-Koszul Gysin maps compose. Thus the fixed virtual class is the
-product of the two ordinary pair classes, including on obstructed
-components.
+For a rank-one block $I_b$ the trace splits off $\OO_W$ from
+$\mathbf R\mathcal Hom_W(I_b,I_b)$, and the trace-free summand
+vanishes off the compact support of the target. The framed scalar
+complex has $\RG_W\OO(-D)=0$. On the support the divisor section
+trivializes $\OO(-D)$, and the trace of composition into
+$\OO(-2D)=K_W$ is the fourfold Serre trace. Thus restriction
+identifies the framed deformation theory and its form with those of
+the ordinary fixed-determinant pair. Tensor the second block by
+$L^{-1}$ to obtain the theory of $G_2$. At the split endpoint of the
+contraction the determinant evaluation of $J$ is the product of the
+two diagonal evaluations and the off-diagonal evaluation: in
+interlaced hyperbolic bases an exchange of two entire trace-dual
+pairs is even. This fixes the relative orientation throughout the
+contraction, since its ratio with the product orientation, using
+positive framing weights on the moving part, is a $\mu_2$-valued sign.
+
+To obtain the product of the fixed virtual structure sheaves, localize
+in the spatial torus as well, and let $Z=Z_1\times Z_2$ be a fully
+fixed component. Its induced fixed theory is
+$E_Z^\bullet=E_1^\bullet\boxplus E_2^\bullet$, the sum of the two
+pullbacks. Each fixed theory has even rank, since its total theory
+has even rank and the moving weights occur in dual pairs. In product
+embeddings and resolutions the cone is the external product of the
+two cones. Their tautological sections are isotropic in separate
+orthogonal summands. With the product orientation above, the localized
+Chow Whitney formula \cite[Lem.~4.8]{KiemPark} applied to these
+sections gives $[Z]^{\vir}=[Z_1]^{\vir}\times[Z_2]^{\vir}$.
+Oh--Thomas virtual Riemann--Roch \cite[Thm.~6.1]{OT} gives
+\[
+ \tau_Z\bigl(\widehat{\OO}^{\vir}_Z\bigr)
+       =\sqrt{\operatorname{td}(E_Z^\bullet)}\cap[Z]^{\vir}.
+\]
+The square-root Todd class is multiplicative. The singular
+Riemann--Roch map $\tau_Z:G_0(Z)_{\Q}\to A_*(Z)_{\Q}$ is an
+isomorphism for quasi-projective $Z$ and respects external products
+(use the localized Chern character in \cite[\S6, before Thm.~6.1]{OT} on external
+products of resolutions in smooth ambient schemes). Hence
+\[
+ \widehat{\OO}^{\vir}_Z=
+ \widehat{\OO}^{\vir}_{Z_1}\boxtimes\widehat{\OO}^{\vir}_{Z_2}
+ \quad\text{in }G_0(Z)_{\Q}.
+\]
+All weights of the fixed theories are zero. This identity also
+applies when one of the $Z_b$ is singular or positive-dimensional;
+the moving characters enter through the normal factor below.
 
 For the moving part define perfect complexes on this product by
 \[
@@ -1464,10 +1560,21 @@ Both threefold Hom complexes have rank zero by Riemann--Roch, since
 the inputs have dimension at most one. Serre duality gives
 $C_{21}^\vee=-w^{-1}C_{12}$ in equivariant $K$-theory. Hence
 $\det C_{12}=\det C_{21}$, since twisting a rank-zero complex by a
-character preserves its determinant. The off-diagonal part of $J$ is
-$l(C_{12}-B')+l^{-1}(C_{21}-A)$. Applying the Oh--Thomas
-$K$-theoretic localization formula \cite[Thm.~7.3]{OT} therefore
-multiplies the product fixed class by
+character preserves its determinant. The off-diagonal part of the endpoint $J$ is
+$l(C_{12}-B')+l^{-1}(C_{21}-A)$. The same alternating characters
+give a half of the moving virtual tangent at the ordinary pair,
+with the opposite overall sign. Indeed the pair triangles give the
+framing terms, and the relative two-term resolution with
+differential $x_4-X_4$ gives the sheaf-to-sheaf terms. Its underlying
+terms are unchanged when $X_4$ is scaled. In the moving complex the
+positive and negative framing weights remain trace dual throughout
+the contraction. At the endpoint, replacing the chosen negative-weight
+half $l^{-1}(A-C_{21})$ by its dual converts to the positive-weight
+polarization. This dual exchange changes the orientation and its
+bracket by the same sign $(-1)^{\rk A}$, since $\rk C_{21}=0$.
+The relative orientation computed there therefore gives the following
+factor in Oh--Thomas localization \cite[Thm.~7.3]{OT} in the chosen half,
+
 \begin{equation}\label{pairs:cross}
        \frac{[ly_2A^\vee][l^{-1}y_1(B')^\vee]}
             {[l(B'-C_{12})][l^{-1}(A-C_{21})]} .
@@ -1994,6 +2101,154 @@ index modulo $1000000007$ at
 $(c_1^{1/2},c_2^{1/2},c_3^{1/2},y^{1/2})=(2,3,5,7)$ and
 $(3,5,7,11)$ is respectively $587040426$ and $796482852$.
 
+\section*{The two closed formulas in CKM's variables}
+Lemma~\ref{face} identifies the framed moduli functors and their
+oriented obstruction theories on every saturated face
+$n=\beta_i=\gamma_i$. On the three punctured Klein branches,
+Lemma~\ref{lem:free-chart} identifies the coherent sheaves and
+their disjoint-support maps with those of the residual order-two
+model. In the interior it is the equality of the two framed-index
+limits in Lemma~\ref{lem:short-translation} that determines the
+rank-one indices. We now express their values in CKM's conventions.
+
+\begin{corollary}[Abelian stable pairs]\label{cor:ckm-pt}
+Let $G=\mu_r$ or $G=(\Z/2)^2$, and let
+$P_{n,\beta}(y)=P_{n,\beta}(X,\OO_X,y)$ denote CKM's stable-pair
+index with the orientations of Theorems~\ref{cyclic} and~\ref{klein}.
+Then CKM Conjecture~1.1, equivalently Conjecture~4.3 of \cite{CKM},
+holds for $G$. In CKM's variables the identity is
+\begin{equation}\label{eq:ckm-pt-cor}
+ \mathcal Z^{\pt}_{X,\OO_X}(y,Q,q)=
+ \PE\!\left(-\sum_{\beta>0}
+ \frac{P_{1,\beta}(t_4)[y]Q^\beta}
+ {[t_4][y^{1/2}q][y^{1/2}q^{-1}]}\right).
+\end{equation}
+\end{corollary}
+\begin{proof}
+The variable $q$ records $\chi(F)$ and $Q_i=Q^{[C_i]}$ records the
+$i$th McKay curve. The numerical sign $(-1)^{\chi(F)}$ belongs to
+our orientation, so these are CKM's counting variables with no
+further sign substitution. Denote by $c_\beta$ the coefficient of
+$Q^\beta$ in the curve polynomial multiplying $H(q,y)$ in
+\eqref{cycpt} or \eqref{klept}. Since $H(q,y)=[y]q+O(q^2)$,
+all products of two positive-degree terms and all Adams operations
+of order at least two have degree at least two. Hence
+\[
+ [qQ^\beta]Z_{\pt}=P_{1,\beta}(y)=[y]c_\beta,\qquad
+ \left.[qQ^\beta]Z_{\pt}\right|_{y=t_4}=P_{1,\beta}(t_4)=[t_4]c_\beta .
+\]
+Thus the geometric indices appearing in \eqref{eq:ckm-pt-cor} are
+\[
+P_{1,\beta}(t_4)=
+\begin{cases}
+ [t_3t_4]/[t_3],
+      &G=\mu_r,\quad \beta=[C_i]+\cdots+[C_j],\ 1\le i\le j<r,\\
+ -1,  &G=(\Z/2)^2,\quad \beta=\alpha_I,\ |I|=1\text{ or }3,\\
+ [t_i^2t_4]/[t_i^2],
+      &G=(\Z/2)^2,\quad \beta=\alpha_{\widehat i},\\
+ 0,   &\text{otherwise}.
+\end{cases}
+\]
+CKM computed these degree-one invariants up to orientation in
+\cite[Lem.~4.6, Props.~4.10, 4.12]{CKM}. Their order of Klein
+characters on $x_1,x_2,x_3$ is $10,01,11$. For
+$\{i,j,k\}=\{1,2,3\}$, the volume relation gives
+$[t_i^2t_4]=-[t_jt_k/t_i]$. Thus the cyclic values choose the plus
+sign of their Proposition~4.10, and all seven Klein values choose
+the minus sign in the displayed conventions of their Proposition~4.12.
+
+It remains to identify the dependence on $q$ and the generic mass.
+Summing two geometric series in the $q$-adic ring gives
+\begin{equation}\label{eq:ckm-H}
+ H(q,y)=\frac{[y]q}{(1-y^{1/2}q)(1-y^{-1/2}q)}
+ =-\frac{[y]}{[y^{1/2}q][y^{1/2}q^{-1}]}.
+\end{equation}
+The bracket product in the denominator is
+$y^{1/2}+y^{-1/2}-q-q^{-1}$, so this expression expanded at $q=0$
+lies in the original half-character ring localized in the spatial weights.
+Putting $c_\beta=P_{1,\beta}(t_4)/[t_4]$ into
+$\PL Z_{\pt}=H(q,y)\sum_\beta c_\beta Q^\beta$ proves
+\eqref{eq:ckm-pt-cor} for all degrees and curve multiplicities.
+\end{proof}
+
+For $r=1$ the resolution is $\A^4$ and has no proper curves, so
+\eqref{eq:ckm-pt-cor} reads $Z_{\pt}=1$. For the nontrivial groups
+CKM established the $n=0,1$ assertion \cite[Prop.~4.15]{CKM}.
+They verified the irreducible classes for every $n$ and the following
+higher classes \cite[Props.~4.16, 4.18]{CKM}. In cyclic orders two
+and three they checked $d[C_i]$ modulo $q^6$ for $d=2,3,4$.
+In order three they also checked the two-component classes with
+multiplicities $(1,1)$ modulo $q^6$, $(1,2)$ and $(1,3)$ and their
+reversals modulo $q^5$, and $(2,2)$ modulo $q^4$. In Klein type
+they checked $d[C_i]$ modulo $q^6$ for $d=2,3$ and modulo $q^7$
+for $d=4$. Their Remark~4.17 specifies the fixed-point signs used
+in the vertex checks. Here Lemma~\ref{face} identifies the oriented
+initial values and Lemma~\ref{lem:short-translation} propagates
+them to all effective classes.
+
+\begin{corollary}[Orbifold point series]\label{cor:ckm-orb}
+With the orientations of the introduction, Conjectures~5.13 and~5.14
+of \cite{CKM} hold at generic weights and mass. Write
+$D_y(q)=[y^{1/2}q][y^{1/2}q^{-1}]$, $\sigma(z)=z+z^{-1}$ and
+\[
+ \mathcal F(u,v,z,w;y,q)=
+ \frac{[uv][vz][zu]}{[u][v][z][w]}\frac{[y]}{D_y(q)}.
+\]
+For $G=\mu_r$ put $q=q_{(r)}=q_0\cdots q_{r-1}$ and
+$Q_{ij}=q_{[i,j]}=q_i\cdots q_j$. Then
+\[
+ Z_{\orb}=\PE\!\left(\mathcal F_r+
+   \frac{[t_1t_2][y]}{[t_3][w]D_y(q)}
+       \sum_{1\le i\le j<r}\sigma(Q_{ij})\right),
+\]
+where $\mathcal F_r$ is the sum of $\mathcal F(u,v,t_3,w;y,q)$ over
+$(u,v)=(t_1^{r-k}t_2^{-k},t_2^{k+1}t_1^{-r+k+1})$, $0\le k<r$.
+
+For $G=(\Z/2)^2$ put $(q_0,Q_1,Q_2,Q_3)=(q_{00},q_{10},q_{01},q_{11})$
+and $q=q_{(2,2)}=q_{00}q_{10}q_{01}q_{11}$. For each $i$, let
+$c_i=t_jt_k/t_i$ with $\{i,j,k\}=\{1,2,3\}$. Then
+\[
+ Z_{\orb}=\PE\!\left(\mathcal F_{2,2}+
+ \frac{[y]}{[w]D_y(q)}\!
+ \left(\sum_{i=1}^3\frac{[c_i]}{[t_i^2]}\sigma(Q_{\widehat i})
+      +\sum_{|I|=1,3}\sigma(Q_I)\right)\right),
+\]
+where $\mathcal F_{2,2}$ is the sum of $\mathcal F(u,v,z,w;y,q)$
+over the central triple $(c_1,c_2,c_3)$ and the three outer triples
+$(c_i^{-1},t_j^2,t_k^2)$.
+\end{corollary}
+\begin{proof}
+Take the plethystic logarithm of the geometric correspondence
+\eqref{crc} and insert Corollary~\ref{cor:ckm-pt} and the smooth
+point series \eqref{points}. By \eqref{eq:ckm-H},
+$H(q,y)=-[y]/D_y(q)$, so each point chart contributes
+$\mathcal F(u,v,z,w;y,q)$. The charts in the proof of
+Lemma~\ref{face} give the weight triples displayed above.
+The pair and its inverse-curve transform replace each $Q_I$ by
+$\sigma(Q_I)$. In cyclic type $[t_3w]=-[t_1t_2]$. In Klein type
+$[t_i^2w]=-[c_i]$, while the singleton and triple coefficients
+are $-1/[w]$ before multiplication by $H$. This gives both displayed
+exponents with the signs of \cite[Conjs.~5.13--5.14]{CKM}.
+The degree sign $(-1)^n$ is already in the geometric orientation
+($n=v_0$ on the orbifold). In particular, the inverse-curve terms
+$q^n Q_I^{-1}$ have nonnegative colour exponents for $n\ge1$ in
+\eqref{intro:variables}. The formulas therefore expand in CKM's
+original unsigned colour variables.
+\end{proof}
+
+For $r=1$ the coloured sum is empty and the sole chart gives the
+smooth affine fourfold formula of \cite[Thm.~1.1]{KR}, as recorded in
+\cite[Prop.~5.15]{CKM}. CKM verified the orbifold formulas through total coloured length
+five for $r=2$, and through length four for $r=3$ and the Klein group,
+with the fixed-point sign qualification in their Remark~4.17
+\cite[Prop.~5.15]{CKM}. Their Theorem~5.17 proves that Conjecture~4.3
+together with the corresponding Conjecture~5.13 or~5.14 implies
+Conjecture~5.16. Here the geometric computations in
+Theorems~\ref{cyclic} and~\ref{klein} first identify the normalized
+orbifold and positive pair series and prove \eqref{crc}.
+Corollary~\ref{cor:ckm-orb} rewrites that identity using the
+independently evaluated smooth point series.
+
 \begin{thebibliography}{99}
 
 \bibitem{BKR}
@@ -2015,6 +2270,12 @@ Compos. Math. \textbf{162} (2026), no.~9, 1887--1955.
 \bibitem{IN}
 Yukari Ito and Hiraku Nakajima, \href{https://doi.org/10.1016/S0040-9383(99)00003-8}{\emph{{McKay} correspondence and {Hilbert}
   schemes in dimension three}}, Topology \textbf{39} (2000), no.~6, 1155--1191.
+
+\bibitem{Keller}
+Bernhard Keller,
+\href{https://arxiv.org/abs/math/0601185}{\emph{On differential graded categories}},
+International Congress of Mathematicians, Vol.~II, Eur. Math. Soc.,
+Zürich, 2006, 151--190.
 
 \bibitem{KiemPark}
 Young-Hoon Kiem and Hyeonjun Park,

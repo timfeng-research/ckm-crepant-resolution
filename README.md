@@ -2,11 +2,11 @@
 
 **Mengzhudong Feng** · [research@timfeng.com](mailto:research@timfeng.com)
 
-**AI-generated preprint · Version 1** · Released November 29, 2026 · 25 pages
+**AI-generated preprint · Version 2** · Released November 29, 2026 · 28 pages
 
 **This manuscript is AI-generated.** OpenAI’s ChatGPT and Codex developed the proposed arguments, drafted the text, and helped check the calculations. The proposed proof awaits independent specialist review.
 
-[Paper webpage](https://www.timfeng.com/research/ckm-crepant-resolution) · [Read version 1 (PDF)](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf) · [Version 1 downloads](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1) · [LaTeX source](ckm-correspondence.tex) · [Research catalog](https://github.com/timfeng-research/research)
+[Paper webpage](https://www.timfeng.com/research/ckm-crepant-resolution) · [Read version 2 (PDF)](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf) · [Version 2 downloads](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v2) · [LaTeX source](ckm-correspondence.tex) · [Research catalog](https://github.com/timfeng-research/research)
 
 ## Overview
 
@@ -16,19 +16,21 @@ The manuscript proposes a proof for cyclic groups of every order $r \ge 2$ and f
 
 ## Reading guide
 
-The links open the indicated pages of the version 1 PDF.
+The links open the indicated pages of the version 2 PDF.
 
 | Start here | What to look for |
 | --- | --- |
-| [The correspondence, p. 3](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf#page=3) | Equation (2) identifies the point-degree variable $q$ and the curve variables $Q$. Equation (3) states the conjectured identity in those variables. |
-| [Cyclic quotients, p. 4](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf#page=4) | Theorem I.1 gives the formulas for the action with weights $(1,-1,0,0)$. Part I uses factorization over disjoint supports to constrain the poles of the orbifold series. |
-| [Stable-pair recurrence, p. 15](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf#page=15) | Lemma I.7 relates coefficients of the plethystic logarithm at fixed curve class and different Euler characteristics. For the boundary values needed to start the recurrence, see the oriented McKay comparison in Lemma I.5. |
-| [Klein-four quotient, p. 20](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf#page=20) | Theorem II.1 is the main statement of Part II. Removing the three order-two branch contributions leaves a calculation on their common line. On the resolution, the recurrence carries the stable-pair calculation from the boundary into the interior. |
-| [Cohomology and coefficient checks, p. 24](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v1.pdf#page=24) | Section II.5 gives the cohomological product and a formula for extracting coefficients. It reports exact checks for 14 interior exponents at degree two and a separate localization check on the reduced triple curve through degree ten at two choices of weights. |
+| [The correspondence, p. 3](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=3) | Equation (2) identifies the point-degree variable $q$ and the curve variables $Q$. Equation (3) states the conjectured identity in those variables. |
+| [Cyclic quotients, p. 4](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=4) | Theorem I.1 gives the formulas for the action with weights $(1,-1,0,0)$. Part I uses factorization over disjoint supports to constrain the poles of the orbifold series. |
+| [Stable-pair recurrence, p. 16](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=16) | Lemma I.7 relates coefficients of the plethystic logarithm at fixed curve class and different Euler characteristics. For the boundary values needed to start the recurrence, see the oriented McKay comparison in Lemma I.5. |
+| [Klein-four quotient, p. 21](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=21) | Theorem II.1 is the main statement of Part II. Removing the three order-two branch contributions leaves a calculation on their common line. On the resolution, the recurrence carries the stable-pair calculation from the boundary into the interior. |
+| [Cohomology and coefficient checks, p. 25](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=25) | Section II.5 gives the cohomological product and a formula for extracting coefficients. It reports exact checks for 14 interior exponents at degree two and a separate localization check on the reduced triple curve through degree ten at two choices of weights. |
+| [Stable-pair formula, p. 26](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=26) | Corollary II.2 extracts the degree-one stable-pair index at mass $y=t_4$ and derives the abelian cases of CKM Conjecture 1.1 (= 4.3). |
+| [Orbifold formulas, p. 27](https://www.timfeng.com/research/ckm-crepant-resolution/paper-v2.pdf#page=27) | Corollary II.3 combines the correspondence with the stable-pair and smooth point series to recover CKM Conjectures 5.13 and 5.14. |
 
 ## Citation and versions
 
-> Mengzhudong Feng. *A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds*. AI-generated preprint, version 1, November 29, 2026. [GitHub release v1](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1).
+> Mengzhudong Feng. *A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds*. AI-generated preprint, version 2, November 29, 2026. [GitHub release v2](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v2).
 
 ```bibtex
 @misc{feng2026ckm,
@@ -36,12 +38,12 @@ The links open the indicated pages of the version 1 PDF.
   title = {A proof of the {Cao--Kool--Monavari} crepant resolution conjecture for {Calabi--Yau} fourfolds},
   year = {2026},
   month = nov,
-  note = {AI-generated preprint, version 1},
-  url = {https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1}
+  note = {AI-generated preprint, version 2},
+  url = {https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v2}
 }
 ```
 
-The [version 1 citation metadata](https://github.com/timfeng-research/ckm-crepant-resolution/blob/v1/CITATION.cff) is machine-readable. The [first public release](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1) includes the PDF and a standalone LaTeX source archive.
+The [version 2 citation metadata](https://github.com/timfeng-research/ckm-crepant-resolution/blob/v2/CITATION.cff) is machine-readable. Version 2 expands the arguments for the global orientations, the Klein-four branch maps and the stable-pair recurrence, and adds Corollaries II.2–II.3. Both [version 2](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v2) and the [first public release](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1) include a PDF and standalone LaTeX source archive.
 
 ## Build the manuscript
 
