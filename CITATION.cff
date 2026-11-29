@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of the AI-generated preprint you consulted."
+title: "A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds"
+authors:
+  - family-names: Feng
+    given-names: Mengzhudong
+version: "1"
+date-released: 2026-11-29
+url: "https://www.timfeng.com/research/ckm-crepant-resolution"
